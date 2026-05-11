@@ -1,0 +1,297 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+}
+
+.bg{
+    position:fixed;
+    width:100%;
+    height:100%;
+
+    background:
+    radial-gradient(circle at top left,#00ffff33,transparent 30%),
+    radial-gradient(circle at bottom right,#ff00ff33,transparent 30%);
+
+    z-index:-1;
+}
+
+header{
+    padding:20px 10%;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:cyan;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:cyan;
+}
+
+.hero{
+    min-height:90vh;
+
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+
+    padding:40px;
+
+    flex-wrap:wrap;
+}
+
+.hero-text h1{
+    font-size:65px;
+    color:cyan;
+
+    text-shadow:
+    0 0 10px cyan,
+    0 0 30px cyan;
+}
+
+.hero-text h2{
+    margin-top:10px;
+    font-size:28px;
+}
+
+.hero-text p{
+    margin-top:20px;
+    max-width:550px;
+    line-height:1.8;
+    color:#ddd;
+}
+
+button{
+    margin-top:25px;
+
+    padding:14px 30px;
+
+    border:none;
+    border-radius:12px;
+
+    background:cyan;
+    color:black;
+
+    font-size:18px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.4s;
+}
+
+button:hover{
+    transform:scale(1.1);
+
+    box-shadow:
+    0 0 20px cyan,
+    0 0 40px cyan;
+}
+
+.card{
+    width:320px;
+    height:320px;
+
+    background:rgba(255,255,255,0.08);
+
+    border:1px solid rgba(255,255,255,0.1);
+
+    border-radius:25px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:
+    0 0 30px #00ffff55,
+    0 0 60px #00ffff33;
+
+    transform:
+    perspective(1000px)
+    rotateY(-12deg);
+
+    transition:0.5s;
+}
+
+.card:hover{
+    transform:
+    perspective(1000px)
+    rotateY(0deg)
+    rotateX(5deg)
+    scale(1.05);
+}
+
+.card h3{
+    color:cyan;
+    font-size:34px;
+
+    text-shadow:
+    0 0 15px cyan;
+}
+
+.card p{
+    margin-top:10px;
+    color:#ddd;
+}
+
+section{
+    padding:100px 10%;
+}
+
+section h2{
+    text-align:center;
+
+    font-size:42px;
+
+    margin-bottom:50px;
+
+    color:cyan;
+
+    text-shadow:
+    0 0 15px cyan;
+}
+
+.about-box{
+    background:rgba(255,255,255,0.05);
+
+    padding:40px;
+
+    border-radius:25px;
+
+    line-height:2;
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+    0 0 20px #00ffff22;
+}
+
+.skill-container,
+.project-container{
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+}
+
+.skill-card,
+.project-card{
+    background:rgba(255,255,255,0.08);
+
+    padding:30px;
+
+    border-radius:20px;
+
+    min-width:230px;
+
+    text-align:center;
+
+    transition:0.4s;
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+    0 0 20px #00ffff22;
+
+    transform:
+    perspective(1000px)
+    rotateX(10deg);
+}
+
+.skill-card:hover,
+.project-card:hover{
+    transform:
+    perspective(1000px)
+    rotateX(0deg)
+    translateY(-10px)
+    scale(1.05);
+
+    box-shadow:
+    0 0 25px cyan,
+    0 0 50px #00ffff55;
+}
+
+.contact{
+    text-align:center;
+}
+
+.social-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+footer{
+    text-align:center;
+
+    padding:25px;
+
+    background:black;
+
+    margin-top:50px;
+}
+
+@media(max-width:768px){
+
+    .hero{
+        text-align:center;
+        gap:50px;
+    }
+
+    .hero-text h1{
+        font-size:42px;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .card{
+        width:280px;
+        height:280px;
+    }
+}
